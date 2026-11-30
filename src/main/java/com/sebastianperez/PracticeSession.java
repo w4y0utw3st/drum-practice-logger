@@ -54,6 +54,7 @@ public class PracticeSession {
         this.date = date;
     }
 
+    //gets entries
     public ArrayList<SessionEntry> getEntries() {
         return entries;
     }

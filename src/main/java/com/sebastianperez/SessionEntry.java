@@ -6,7 +6,7 @@ public class SessionEntry {
     private int tempo;
 
 
-
+    //constructor
     public SessionEntry(Exercise exercise, int time, int tempo) {
         if (time <= 0 || tempo <= 0) {
             throw new IllegalArgumentException("Minutes and tempo must be positve.");

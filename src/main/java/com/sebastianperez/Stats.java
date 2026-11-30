@@ -30,6 +30,8 @@ public class Stats {
         return names;
     }
 
+
+    //returns the best tempo for an exercise out of all sessions
     public static int bestTempo(ArrayList<PracticeSession> sessions, String exerciseName) {
         int best = 0;
         for (int i = 0; i < sessions.size(); i++) {
