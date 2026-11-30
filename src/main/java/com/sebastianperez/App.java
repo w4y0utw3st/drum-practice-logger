@@ -51,7 +51,7 @@ public class App {
 
 
             if (choice == 1) {
-                String name = readText("Excrcise name: ");
+                String name = readText("Exercise name: ");
                 int time = readInt("Minutes: ", 1, 600);
                 int tempo = readInt("BPM: ", 20, 400);
 
