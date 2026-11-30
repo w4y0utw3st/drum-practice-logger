@@ -21,3 +21,5 @@ Tech stack:
 Java, Maven, JDBC, Neon, JUnit, GitHub Actions
 
 
+Demo video:
+https://youtu.be/Yivo-wUez6o
